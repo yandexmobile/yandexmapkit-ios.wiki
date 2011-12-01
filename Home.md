@@ -1,1 +1,1 @@
-Welcome to the yandexmapkit-ios wiki!
+1. [[Добавление Yandex Map Kit в проект]]
