@@ -5,6 +5,7 @@
     * ``AVFoundation``
     * ``CoreData``
     * ``CoreLocation``
+    * ``CoreTelephony``
     * ``QuartzCore``
     * ``MessageUI``
     * ``OpenGLES``
