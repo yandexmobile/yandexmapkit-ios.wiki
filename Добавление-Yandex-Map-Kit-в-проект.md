@@ -1,4 +1,4 @@
-1. Получить API ключ, отправив письмо по адресу support@mobmaps.yandex.ru с темой "Yandex.Mobmaps"
+1. Получить API ключ, отправив письмо по адресу mapkit@mobile.yandex.ru с темой "Получение ключа для MapKit"
 1. Скачать архив библиотеки из [секции "Downloads"](https://github.com/yandexmobile/yandexmapkit-ios/downloads)
 1. Распаковать и добавить в проект папку ``YandexMapKit``
 1. Добавить в проект следующие фреймворки и библиотеки:
