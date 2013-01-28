@@ -18,6 +18,6 @@
     * ``QuartzCore``
     * ``Security``
     * ``SystemConfiguration``
-5. Добавить следующий флаг линковки (Other linker flags): -all_load
+5. Добавить следующий флаг линковки (Other linker flags): ``-all_load``
 
-Если -all_load мешает работе другим библиотекам, можно попробовать добавить опцию -force_load только для YandexMapKit. Делается это там же, где и -all_load, только после -force_load (на строчку ниже) перетащите мышкой libYandexMapKit.a из дерева проекта.
+Если ``-all_load`` мешает работе другим библиотекам, можно попробовать добавить опцию ``-force_load`` только для YandexMapKit. Делается это там же, где и ``-all_load``, только после ``-force_load`` (на строчку ниже) перетащите мышкой libYandexMapKit.a из дерева проекта.
