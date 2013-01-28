@@ -1,5 +1,5 @@
 1. Получить API ключ, отправив письмо по адресу mapkit@mobile.yandex.ru с темой "Получение ключа для MapKit"
-1. Скачать [архив библиотеки](http://m.soft.yandex.ru/download/mapkit/ios-v1/yamapkit-file.zip)
+1. Скачать [архив библиотеки](http://m.soft.yandex.ru/download/mapkit/ios-v1/yamapkit-file.zip).
 1. Распаковать и добавить в проект папку ``YandexMapKit``
 1. Добавить в проект следующие фреймворки и библиотеки:
     * ``AVFoundation``
