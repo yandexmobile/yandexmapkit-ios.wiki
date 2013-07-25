@@ -1,4 +1,3 @@
-
 ## Через CocoaPods
 
 ``pod 'YandexMapKit'``
@@ -8,7 +7,7 @@
 ## Вручную
 
 1. Получить API ключ, отправив письмо по адресу mapkit@mobile.yandex.ru с темой "Получение ключа для MapKit"
-2. Скачать [архив библиотеки](http://m.soft.yandex.ru/download/mapkit/ios-v1/yamapkit-file.zip).
+2. Скачать [архив библиотеки](http://m.soft.yandex.ru/download/mapkit/ios-v2/yamapkit-file.zip).
 3. Распаковать и добавить содержимое в проект в папку ``YandexMapKit``
 4. Добавить в проект следующие фреймворки и библиотеки:
     * ``AudioToolbox``
