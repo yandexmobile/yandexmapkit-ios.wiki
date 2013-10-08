@@ -20,7 +20,7 @@
 
 ## Важные изменения:
 * Начиная с версии 1.0.4, удалены API, позволяющие конфигурировать балун путем присвоения свойств `rightCalloutAccessoryView`, `leftCalloutAccessoryView` и `calloutContentView` объекту `YMKAnnotationView`. Теперь эти view необходимо присваивать в объект `YMKCalloutView`, используя соответствующие свойства `leftView`, `rightView`.
-* Для конфигурирования балуна необходимо реализовать делегат-метод `- (YMKCalloutView *)mapView:(YMKMapView *)mapView calloutViewForAnnotation:(id<YMKAnnotation>)annotation`. Если он не реализован, то будет создан стандартный балун с заголовком и поздаголовком из аннотации. Если он реализован, то в нем необходимо попробовать запросить переиспользуемый объект, воспользовавшись методом `-[YMKMapView dequeueReusableAnnotationViewWithIdentifier:]`. Если в результате вызова этого метода был возвращен `nil`, необходимо создать балун через `-[YMKCalloutView initWithReuseIdentifier:]` и назначить ему свойства `contentView`, `leftView`, `rightView` по вкусу.
+* Для конфигурирования балуна необходимо реализовать делегат-метод `- (YMKCalloutView *)mapView:(YMKMapView *)mapView calloutViewForAnnotation:(id<YMKAnnotation>)annotation`. Если он не реализован, то будет создан стандартный балун с заголовком и поздаголовком из аннотации. Если он реализован, то в нем необходимо попробовать запросить переиспользуемый объект, воспользовавшись методом `-[YMKMapView dequeueReusableCalloutViewWithIdentifier:]`. Если в результате вызова этого метода был возвращен `nil`, необходимо создать балун через `-[YMKCalloutView initWithReuseIdentifier:]` и назначить ему свойства `contentView`, `leftView`, `rightView` по вкусу.
 
 ## Изменения в API:
 
