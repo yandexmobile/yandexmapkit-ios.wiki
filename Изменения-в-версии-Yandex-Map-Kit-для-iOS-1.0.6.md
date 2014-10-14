@@ -1,0 +1,1 @@
+1. Исправлен крэш на iPhone 6+. [#155](https://github.com/yandexmobile/yandexmapkit-ios/issues/155)
